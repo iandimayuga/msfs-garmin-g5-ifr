@@ -75,6 +75,7 @@ You can request support for additional aircraft via GitHub issues.
     - A new preset for the C152, replacing the attitude indicator and directional gyro with G5.
 - *Asobo Cessna 172SP*
     - 2 new presets for the classic C172, with Analog gauges combined with G5 and IFD variant with G5.
+    - Optional companion package (`gomez-garmin-g5-c172-tdsgtnxi`) adds an `Enhanced Garmin G5 + TDS GTNXi` preset for users with `tds-gtnxi-gauge`, `marcfsx-instruments-tdssim-gtnxi750`, and `marcfsx-instruments-tdssim-gtnxi650` installed (keep `marcfsx-tdsgtnxi-integration-c172sp` disabled).
 - *Microsoft Cessna 185F Skywagon*
     - A new preset for the C185F, replacing the vacuum attitude indicator and directional gyro with G5.
 - *Microsoft Piper PA28-236 Dakota*

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AssetPackage Version="1.4.0" Name="gomez-garmin-g5-c172-tdsgtnxi">
+	<ItemSettings>
+		<ContentType>AIRCRAFT</ContentType>
+		<Title>Garmin G5 Enhanced - C172SP TDS GTNXi</Title>
+		<Manufacturer>Gomez</Manufacturer>
+		<Creator>Jan Gamec</Creator>
+	</ItemSettings>
+	<Flags>
+		<VisibleInStore>false</VisibleInStore>
+		<CanBeReferenced>false</CanBeReferenced>
+	</Flags>
+	<PackageOrderHint>CUSTOM_SIMOBJECTS_PATCH</PackageOrderHint>
+	<Dependencies>
+		<Dependency Version="1.4.0">
+			<Name>gomez-garmin-g5-enhanced</Name>
+		</Dependency>
+		<Dependency Version="1.0.0">
+			<Name>marcfsx-instruments-tdssim-gtnxi750</Name>
+		</Dependency>
+		<Dependency Version="1.0.0">
+			<Name>marcfsx-instruments-tdssim-gtnxi650</Name>
+		</Dependency>
+		<Dependency Version="1.0.0">
+			<Name>tds-gtnxi-gauge</Name>
+		</Dependency>
+	</Dependencies>
+	<AssetGroups>
+		<AssetGroup Name="ContentInfo">
+			<Type Version="0">ContentInfo</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageDefinitions\gomez-garmin-g5-c172-tdsgtnxi\ContentInfo\</AssetDir>
+			<OutputDir>ContentInfo\gomez-garmin-g5-c172-tdsgtnxi\</OutputDir>
+		</AssetGroup>
+		<AssetGroup Name="simobjects-c172-g5-tdsgtnxi">
+			<Type Version="0">Copy</Type>
+			<Flags>
+				<FSXCompatibility>false</FSXCompatibility>
+			</Flags>
+			<AssetDir>PackageSources-tdsgtnxi\simobjects\</AssetDir>
+			<OutputDir>simobjects\</OutputDir>
+		</AssetGroup>
+	</AssetGroups>
+</AssetPackage>

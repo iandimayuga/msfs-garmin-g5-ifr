@@ -4,6 +4,7 @@
 	<TemporaryOutputDirectory>_PackageInt</TemporaryOutputDirectory>
 	<Packages>
 		<Package>PackageDefinitions\gomez-garmin-g5-enhanced.xml</Package>
+		<Package>PackageDefinitions\gomez-garmin-g5-c172-tdsgtnxi.xml</Package>
 	</Packages>
 	<PublishingGroups/>
 </Project>
