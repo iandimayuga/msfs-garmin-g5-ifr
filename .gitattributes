@@ -1,2 +1,6 @@
-# Normalize line endings: store LF in the repo, auto-detect binaries
-* text=auto
+# Normalize line endings: store LF in the repo, check out LF on all platforms
+* text=auto eol=lf
+
+# Windows batch files must use CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf

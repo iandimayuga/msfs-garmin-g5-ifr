@@ -89,7 +89,9 @@ interface G5CustomIndexedEventRoots {
 
 /** Indexed G5 events, suffixed with the instrument index (e.g. `g5_backlight_auto_level_1`). */
 export type G5CustomIndexedEvents = {
-    [Topic in keyof G5CustomIndexedEventRoots as IndexedEventType<Topic>]: G5CustomIndexedEventRoots[Topic]
+    [
+        Topic in keyof G5CustomIndexedEventRoots as IndexedEventType<Topic>
+    ]: G5CustomIndexedEventRoots[Topic]
 }
 
 const negate = (value: number): number => -value
